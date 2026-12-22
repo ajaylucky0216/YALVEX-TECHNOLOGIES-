@@ -1,0 +1,10 @@
+{
+  "name": "yalvex-technologies-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official static website for YALVEX TECHNOLOGIES PRIVATE LIMITED",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000"
+  }
+}
